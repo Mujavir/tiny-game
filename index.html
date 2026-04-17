@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Sumo Bumpers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-container">
+        <!-- Main Menu -->
+        <div id="main-menu" class="overlay active">
+            <h1 class="title">SUMO <span style="color: #ff4757;">BUMPERS</span></h1>
+            <p>Ram your friends off the island before it collapses!</p>
+            <div class="controls-grid">
+                <div style="color: #ff4757;">P1 (Red): W A S D</div>
+                <div style="color: #1e90ff;">P2 (Blue): Arrows</div>
+                <div style="color: #2ed573;">P3 (Green): I J K L</div>
+                <div style="color: #ffa502;">P4 (Yellow): Numpad 8 4 5 6</div>
+            </div>
+            <button id="btn-start" class="btn">START BRAWL</button>
+        </div>
+
+        <!-- Round Over -->
+        <div id="round-over" class="overlay hidden">
+            <h1 class="title" id="round-winner" style="color: #fff;">P1 WINS!</h1>
+            <p>Next round starting soon...</p>
+        </div>
+
+        <!-- In-game Score HUD -->
+        <div id="hud" class="hidden">
+            <div id="score-p1" class="score-card" style="background: #ff4757;">P1: <span>0</span></div>
+            <div id="score-p2" class="score-card" style="background: #1e90ff;">P2: <span>0</span></div>
+            <div id="score-p3" class="score-card" style="background: #2ed573;">P3: <span>0</span></div>
+            <div id="score-p4" class="score-card" style="background: #ffa502;">P4: <span>0</span></div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
